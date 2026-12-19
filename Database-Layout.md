@@ -1,3 +1,4 @@
+```mermaid
 erDiagram
     companies ||--o{ users : "hat"
     companies ||--o{ kontakte : "hat"
